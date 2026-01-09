@@ -1,3 +1,13 @@
 build/
 install/
 log/
+*.db3
+*.bag
+*.pgm~
+*.yaml~
+
+__pycache__/
+*.pyc
+
+.vscode/
+.idea/
